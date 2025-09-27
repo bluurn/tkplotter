@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+venv/
+ENV/
+
+# Logs
+*.log
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Misc
+*.swp
+*.bak
+*.tmp
